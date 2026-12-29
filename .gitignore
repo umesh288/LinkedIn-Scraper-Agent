@@ -1,0 +1,5 @@
+.env
+linkedin_cookies.json
+.DS_Store
+raw_jobs.json
+_batch_*.json
